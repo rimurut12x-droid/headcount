@@ -1,0 +1,1752 @@
+{
+  "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+  "token": {
+    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+    "name": "Quantum Inu",
+    "symbol": "QI",
+    "decimals": 6,
+    "priceUsd": 0.0006623663684,
+    "image": "https://coin-images.coingecko.com/coins/images/102179372/large/04a7hhafp6m3mhze5s59jiq5w9i2.?1791614028",
+    "reserveUsd": 64433.25561811331
+  },
+  "pool": {
+    "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+    "name": "QI / SOL",
+    "dex": "pumpswap",
+    "reserveUsd": 86113.1293,
+    "priceUsd": 0.0006744580272,
+    "createdAt": "2026-10-09T04:48:07Z",
+    "quote": "SOL"
+  },
+  "crowd": {
+    "trades": 300,
+    "anomalous": 0,
+    "wallets": 208,
+    "windowSec": 5360,
+    "from": 1796444699,
+    "to": 1796450059,
+    "totalUsd": 12145.944134372437,
+    "effective": 27.528014298306346,
+    "verdict": {
+      "id": "room",
+      "label": "A room",
+      "text": "Dozens of wallets share the volume."
+    },
+    "top1SharePct": 10.066741554019044,
+    "top5SharePct": 35.697126049870135,
+    "roundTripWallets": 22,
+    "roundTripSharePct": 23.491700580243833,
+    "busyWallets": 4,
+    "busySharePct": 10.095783031021623,
+    "metronomeWallets": 2,
+    "metronomeSharePct": 0.09254446373739095,
+    "plainSharePct": 76.41575495601877,
+    "buyUsd": 5539.97859626006,
+    "sellUsd": 6605.965538112386,
+    "top": [
+      {
+        "wallet": "MriyaNN8TMp6qRWjfr723PK7xgQK7yCt7Kg2v2PQu7X",
+        "usd": 1222.700805302809,
+        "sharePct": 10.066741554019044,
+        "trades": 1,
+        "buys": 0,
+        "sells": 1,
+        "roundTrip": false,
+        "repeatedSize": 1
+      },
+      {
+        "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+        "usd": 1138.1006769804153,
+        "sharePct": 9.370211688687462,
+        "trades": 25,
+        "buys": 13,
+        "sells": 12,
+        "roundTrip": true,
+        "repeatedSize": 2
+      },
+      {
+        "wallet": "7CKQGG3Fzq4TMVfhVE5R8uydfck8gPCTiUWYhmkhqkVA",
+        "usd": 740.9761890252844,
+        "sharePct": 6.100605937486222,
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "roundTrip": false,
+        "repeatedSize": 1
+      },
+      {
+        "wallet": "GPTdxtL8dBStJzNFJFLfqNY1WR29TK1sc9eGHk8RVMMM",
+        "usd": 687.1535167894847,
+        "sharePct": 5.6574730559222095,
+        "trades": 4,
+        "buys": 0,
+        "sells": 4,
+        "roundTrip": false,
+        "repeatedSize": 2
+      },
+      {
+        "wallet": "5AHDVaz84iHGQvohKm7yjdWHWa1mW5J66BPezA9Zj7Hc",
+        "usd": 546.8217994957441,
+        "sharePct": 4.5020938137552005,
+        "trades": 3,
+        "buys": 1,
+        "sells": 2,
+        "roundTrip": true,
+        "repeatedSize": 1
+      },
+      {
+        "wallet": "BUSKMzedNNjBKEgurKqHPr7WXJeMubkzGUwa4t1jBiGu",
+        "usd": 483.89861681319366,
+        "sharePct": 3.9840346000257307,
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "roundTrip": false,
+        "repeatedSize": 1
+      },
+      {
+        "wallet": "DpWjFMqVLhT14XGZDS7dvNTRqhHr8yecC9jfk6KZeRp9",
+        "usd": 377.8441171078241,
+        "sharePct": 3.1108665816973704,
+        "trades": 2,
+        "buys": 1,
+        "sells": 1,
+        "roundTrip": true,
+        "repeatedSize": 2
+      },
+      {
+        "wallet": "9szoj2cbY6Rbw44PL4skXzLZWcjdg9cLHJbGn9UamiTA",
+        "usd": 283.13863963857193,
+        "sharePct": 2.3311373451595516,
+        "trades": 2,
+        "buys": 0,
+        "sells": 2,
+        "roundTrip": false,
+        "repeatedSize": 1
+      },
+      {
+        "wallet": "2kLmL5NXkJ3AHULg9V6PAbmpj4MHeZ68Lu95bTnfiT2C",
+        "usd": 280.5447645897069,
+        "sharePct": 2.3097814503837433,
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "roundTrip": false,
+        "repeatedSize": 1
+      },
+      {
+        "wallet": "D1aDZDVXJ1sakUevj1ckN96VK69WUWvhXPbpJwVN9F25",
+        "usd": 232.02282561953396,
+        "sharePct": 1.9102905715079037,
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "roundTrip": false,
+        "repeatedSize": 1
+      }
+    ]
+  },
+  "day": {
+    "volumeUsd": 1057459.83193299,
+    "trades": 16772,
+    "traders": 4132,
+    "usdPerTrader": 255.91961082598985,
+    "tradesPerTrader": 4.059051306873185
+  },
+  "wallets": {
+    "profiles": [
+      {
+        "wallet": "MriyaNN8TMp6qRWjfr723PK7xgQK7yCt7Kg2v2PQu7X",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1796447053,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      },
+      {
+        "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1796449792,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      },
+      {
+        "wallet": "7CKQGG3Fzq4TMVfhVE5R8uydfck8gPCTiUWYhmkhqkVA",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1796406555,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      },
+      {
+        "wallet": "GPTdxtL8dBStJzNFJFLfqNY1WR29TK1sc9eGHk8RVMMM",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1794976507,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      },
+      {
+        "wallet": "5AHDVaz84iHGQvohKm7yjdWHWa1mW5J66BPezA9Zj7Hc",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1794542443,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      },
+      {
+        "wallet": "BUSKMzedNNjBKEgurKqHPr7WXJeMubkzGUwa4t1jBiGu",
+        "sigs": 77,
+        "full": false,
+        "firstSeen": 1796277475,
+        "funder": "75fKcDkNUNzpBigDd3znWYiwFVhAgFGMxUMh3pCs9EPu",
+        "ageSec": 172617,
+        "young": true,
+        "clustered": false
+      },
+      {
+        "wallet": "DpWjFMqVLhT14XGZDS7dvNTRqhHr8yecC9jfk6KZeRp9",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1791079398,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      },
+      {
+        "wallet": "9szoj2cbY6Rbw44PL4skXzLZWcjdg9cLHJbGn9UamiTA",
+        "sigs": 1000,
+        "full": true,
+        "firstSeen": 1795403910,
+        "funder": null,
+        "ageSec": null,
+        "young": false,
+        "clustered": false
+      }
+    ],
+    "checked": 8,
+    "young": 1,
+    "clusters": [],
+    "clusteredWallets": 0
+  },
+  "story": "QI's last 300 trades ($12.1k over 89 minutes) came from 208 wallets, but the effective headcount is 27.5: a room. The top 5 wallets did 36% of the volume. 23% came from wallets that bought and sold in the same window. On Solana, 1 of the top 8 wallets are less than a week old. Over 24 hours CoinGecko counts 4,132 traders for $1.1M of volume: $256 and 4.1 trades per trader.",
+  "series": [
+    [
+      1796450059,
+      "BDAEE5SnzsULhspwsEcW8mFTHaj8YUA1gfF5NvmDphvZ",
+      -15.897789897405302
+    ],
+    [
+      1796450041,
+      "82vDRwsebqxJWJPcnT9w6ECny8r2ry5EovP4Dkkt6phB",
+      -1.4569801675307676
+    ],
+    [
+      1796449918,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      19.803425898141615
+    ],
+    [
+      1796449914,
+      "5tra33amvzXwnnzgwtaYEofWJifwyRc5WcVGxKqtNkiy",
+      -14.666101864193001
+    ],
+    [
+      1796449885,
+      "A7ohVd8uJcSQv1QY2af2QNWCjQLqdo1JkrAhT1vj29y5",
+      5.4108063747029345
+    ],
+    [
+      1796449878,
+      "HwhQoNxryHULKHgY1yyTE8fz3ZBtrv2qygiXTXrEmLbj",
+      60.80977267805545
+    ],
+    [
+      1796449855,
+      "HMraodnvyDq84eaSQGinzqa9Xqt5FvAs7ZVoGWxzseqt",
+      -0.0004938538350514416
+    ],
+    [
+      1796449839,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      39.72125593065471
+    ],
+    [
+      1796449804,
+      "HmFhjTFQS8PTrFdmiBrFcvrwfUCPspo1A7RCSLAvGRxQ",
+      -4.492827360878387
+    ],
+    [
+      1796449636,
+      "CK388LJidSqE6GxjdeMcMEZejsB3UVq8MVLaEoo3MEkS",
+      -0.05027948724191475
+    ],
+    [
+      1796449622,
+      "GtxEPV9dGLAHdd9B6jDt6ZNHU5zNG5H5ym4uWJNBg7yE",
+      -100.41811102326056
+    ],
+    [
+      1796449616,
+      "6htu7YsdKqRqmrXzdE9ADkpmsgDtt8GQDM7p1C7kMmZj",
+      -13.066641602185957
+    ],
+    [
+      1796449599,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      2.8840309162766062
+    ],
+    [
+      1796449596,
+      "7eeTbZ2xkdbqzP3A7QRk8w5c7ygJWc8AhzeRtySG4NkV",
+      2.8840159470253743
+    ],
+    [
+      1796449591,
+      "6nRjkx3h1Tw1vxn93eTtgf9pL8P17Mu2sEiynNVHTC8n",
+      1.0717695391354556
+    ],
+    [
+      1796449590,
+      "CoBSYFYVncXBtpZKU1yDEWrbUDVdnvsyoM5JEsEW3Zo2",
+      -86.5426325898555
+    ],
+    [
+      1796449580,
+      "KNTLzbf39CV2bJHHNySeqrHwizQ2kt4oP1U1YvrsbpY",
+      -22.248949229339477
+    ],
+    [
+      1796449545,
+      "5qMqUr5F8KmFwnmnCUDehRfmreECAxHkjicgT7EtrHTr",
+      5.937207145141585
+    ],
+    [
+      1796449450,
+      "5qMqUr5F8KmFwnmnCUDehRfmreECAxHkjicgT7EtrHTr",
+      3.1561983007359387
+    ],
+    [
+      1796449430,
+      "E5d3XF848iAuG5JSpysu8joN5AwJLz4Cns4YjFedGqHn",
+      71.55113513205653
+    ],
+    [
+      1796449428,
+      "9fxtxTaVQraMi6iGaGqNFh5t4iYC9YFoUxqFFw7Gk6Cz",
+      -15.134232940234469
+    ],
+    [
+      1796449415,
+      "A8A9GoxfmcjY2QAQ8tYS98SqDBF6hUFDmxAKBsLw29sL",
+      -1.7692124495119212
+    ],
+    [
+      1796449415,
+      "45Sn4KL1MHqwnpvcyjLnQnCtJDmw6zDeBnPevs5b4ZyG",
+      230.22949326087894
+    ],
+    [
+      1796449415,
+      "D1aDZDVXJ1sakUevj1ckN96VK69WUWvhXPbpJwVN9F25",
+      232.02282561953396
+    ],
+    [
+      1796449415,
+      "ARoYWhKhiLbqhugUJYkhEWAkBMWCW8QK64kRqJ2sb8sk",
+      28.40636381966478
+    ],
+    [
+      1796449401,
+      "2sEXVQbpCj95s1PHPThbo9Q8wtYhpwL3fGeABMo5sQTQ",
+      -20.763534864266273
+    ],
+    [
+      1796449401,
+      "2jHG3RfsAPbELuds9BwvhiUrcYK8ZXtc9hSoM48gLEDX",
+      -21.749689679596493
+    ],
+    [
+      1796449399,
+      "7eeTbZ2xkdbqzP3A7QRk8w5c7ygJWc8AhzeRtySG4NkV",
+      2.585188202607899
+    ],
+    [
+      1796449396,
+      "8wysoxkn8jEZ4D3onQ6HHZRZQLu6vmcC37nzZH5tqxQq",
+      -10.934648547464258
+    ],
+    [
+      1796449390,
+      "T3cpeyAZBEUeJLG3uHEJHQfkmKK3GCrv7esRxkt6w3x",
+      7.833730904494475
+    ],
+    [
+      1796449390,
+      "7eeTbZ2xkdbqzP3A7QRk8w5c7ygJWc8AhzeRtySG4NkV",
+      2.8832052150502854
+    ],
+    [
+      1796449385,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      2.769031577883229
+    ],
+    [
+      1796449381,
+      "7eeTbZ2xkdbqzP3A7QRk8w5c7ygJWc8AhzeRtySG4NkV",
+      2.8838436400563303
+    ],
+    [
+      1796449325,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      -35.52478541475588
+    ],
+    [
+      1796449317,
+      "HxvQ8e8nwQHC4Bn2ZfuP433Uh5Rfthaj8moxnffuAeEj",
+      3.1556916396951453
+    ],
+    [
+      1796449297,
+      "DpWjFMqVLhT14XGZDS7dvNTRqhHr8yecC9jfk6KZeRp9",
+      -185.23490711930583
+    ],
+    [
+      1796449250,
+      "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
+      9.647683027524618
+    ],
+    [
+      1796449237,
+      "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+      10.028743136805206
+    ],
+    [
+      1796449154,
+      "CBjcd5QSuaipoRVpgiGyuiL3wvVbobxKeeXbFkxEWeGo",
+      -111.7710966685989
+    ],
+    [
+      1796449117,
+      "HWCHC1VzTqLABGU4ve6cVs5iisFuzEThQdMEb8FWiUb7",
+      -41.64793924169513
+    ],
+    [
+      1796449063,
+      "95rXNFMf4LvRDmZGg5VtkN7ZhnJZh7R2Jj5cNeRRNrnH",
+      -6.142280726667725
+    ],
+    [
+      1796449035,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      61.12084772929389
+    ],
+    [
+      1796449025,
+      "Hkek88UfFbeh6H1jJ9GAJHoZps61XN4mNxCPq4FSBTZr",
+      4.348543703596515
+    ],
+    [
+      1796448866,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -3.345366085552896
+    ],
+    [
+      1796448864,
+      "9B13GcYcdy9XbAFaHQBEAhmFRjftKXMJxtccPADx2kjV",
+      11.450375592611865
+    ],
+    [
+      1796448784,
+      "2nEwgMGdEuLXdv2em7osdvz54EricJLCt8PmcfX6cLUE",
+      -29.8449133772218
+    ],
+    [
+      1796448784,
+      "DTMAARNmGHavTTjQye2ftEm6E2WniNUp5bcYNPBUATgs",
+      -29.735547039553936
+    ],
+    [
+      1796448776,
+      "2Nzg3X6JuXULurfy8LVEfryiHLkSzzkjeszeNgawrtrs",
+      -9.889903352592707
+    ],
+    [
+      1796448771,
+      "9wB6bnHw5FyBKZKmNmx9R5raAXEA4vVj4iWgkpfZnyov",
+      59.186332253047574
+    ],
+    [
+      1796448680,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      2.8071211040583006
+    ],
+    [
+      1796448654,
+      "AAKyuVZQnaDZGuW4v2rDE115Cea7Zt12a6wWKSCGE7dR",
+      -59.718238700710145
+    ],
+    [
+      1796448654,
+      "8KZzyjcZ9CHxoMmiDRxPmhdwNT3JjAW8RvTH9RmfTRjk",
+      -10.298191643897841
+    ],
+    [
+      1796448654,
+      "4D7Hfv3jC3fub7sgXBo6nvBTsqzPjszwtrX1D45vBoeF",
+      -10.307877900293972
+    ],
+    [
+      1796448653,
+      "HAWK3BVnwptKRFYfVoVGhBc2TYxpyG9jmAbkHeW9tyKE",
+      -0.049650257780066445
+    ],
+    [
+      1796448612,
+      "2kLmL5NXkJ3AHULg9V6PAbmpj4MHeZ68Lu95bTnfiT2C",
+      280.5447645897069
+    ],
+    [
+      1796448569,
+      "EVHBKZ1VnYbWo9qPctw5D3YEkgim7yHADsaF5gT3KcNG",
+      -37.06124983255595
+    ],
+    [
+      1796448533,
+      "hvUJEpdYmmic4Lbf8263TiSdrbtVZHrLG5ZfvmKycxD",
+      -23.18714393608468
+    ],
+    [
+      1796448451,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      -3.40868559188158
+    ],
+    [
+      1796448431,
+      "7UBnep2BY4KdUTgr4sa7eTKimaowLjNvLy7aqXbPvjew",
+      -0.24876900047412498
+    ],
+    [
+      1796448425,
+      "CiHSRoxYjeEFEdJfKgQ59h82Kq5Tv9usNgaegZQeVz4b",
+      -6.509127556993915
+    ],
+    [
+      1796448414,
+      "6wCdP7p5Fh1t8AEUv7oa9MJuxTuo3XddLUEwb88MqxBP",
+      -0.1860652432880592
+    ],
+    [
+      1796448342,
+      "ERRuSB54hz7WTCZ59JcBFvicQRo6zJJxgpUWH8J2AQha",
+      -12.88307189184303
+    ],
+    [
+      1796448342,
+      "Em7PZUJR4bHHEGCTMWXvf9uHi4KbMdQjFUijHEF1vaQq",
+      -12.900290549769256
+    ],
+    [
+      1796448277,
+      "54NvJCc6kbyuMWrQYbTRy5otjf5LhKZYjWdvKYBXhz93",
+      -12.29876633443785
+    ],
+    [
+      1796448241,
+      "4tPsYYdJMcqWq2cqHesZCs4d7fysFFdf2TaLeDhAofNp",
+      -14.00004796386956
+    ],
+    [
+      1796448241,
+      "CMfQuyvbkeJ3V4EiacyPNX6ZvzbLEnRRNCAJsPhQCgZq",
+      -9.234783182319385
+    ],
+    [
+      1796448241,
+      "CMfQuyvbkeJ3V4EiacyPNX6ZvzbLEnRRNCAJsPhQCgZq",
+      -4.21884987022535
+    ],
+    [
+      1796448219,
+      "9wMe2UdB85Xq4quZUbMthpFTv3VzjeDdp5Sz2BpPDhF6",
+      -15.140321350544085
+    ],
+    [
+      1796448218,
+      "4rwJhESC2eME95gryh1KCAXXbXf5MX7xnY7DnYPhncGv",
+      3.785922086967131
+    ],
+    [
+      1796448203,
+      "5dCnoS4muwRs7zugBwfBsgQFk8yTjYBdDWq1WZtmsvcm",
+      3.8274153895806684
+    ],
+    [
+      1796448166,
+      "PaoAVgF2hpgZCxv2wZPTmtn15zrSpVNzQpwqayuc3Ri",
+      114.6840995079154
+    ],
+    [
+      1796448159,
+      "DJqXxfMgGjvxBGxdzg56vDy5PRTzQyiVkCYm88irGECL",
+      -6.234411699062428
+    ],
+    [
+      1796448148,
+      "DKa5K2VG6UyY2QjL8k2j3spm1j9AQg3eVioN1Z5wCVk3",
+      -56.58853147570562
+    ],
+    [
+      1796448110,
+      "9ycP4TQ4Vy8QnyTAapStTgoJSrpNfcLZfHpmy4j5k6KV",
+      -4.542014445040639
+    ],
+    [
+      1796448017,
+      "DKa5K2VG6UyY2QjL8k2j3spm1j9AQg3eVioN1Z5wCVk3",
+      57.1584245701545
+    ],
+    [
+      1796448003,
+      "BkUSAHXNeXdzT4e9K8Yj9WmSQE6oa5rfQVYxKhezgtfu",
+      -8.864332648607705
+    ],
+    [
+      1796447987,
+      "4ETcnpXZ613FqpoaN53n1wS1cMtJcVk7ZShEef6sQdGE",
+      23.04759919176307
+    ],
+    [
+      1796447987,
+      "93mHHYnW8JtSvxkj5nx6x3knNE9E6Qir9yQVPjXqBYU",
+      230.50084240139327
+    ],
+    [
+      1796447969,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -2.300237828793065
+    ],
+    [
+      1796447928,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -45.97947878023449
+    ],
+    [
+      1796447892,
+      "4K3a2ucXiGvuMJMPNneRDyzmNp6i4RdzXJmBdWwGwPEh",
+      -0.4441474303142822
+    ],
+    [
+      1796447885,
+      "GKy7LKqboxeVBikQDaKzAZDMbVDMpt2a8tXFn9f8gfbB",
+      -123.28449604623769
+    ],
+    [
+      1796447854,
+      "37Xk6krsEGnmmGyDWZjFfwqe1NPpz3jtYLbWppG4yTzg",
+      224.9711590571576
+    ],
+    [
+      1796447847,
+      "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
+      -3.4275896104980186
+    ],
+    [
+      1796447813,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -1.669099439745668
+    ],
+    [
+      1796447801,
+      "132zPJVNcRyHkXFcwFfQvbR5BwaSbGYDzS13iC7EfyzD",
+      -20.894794194547124
+    ],
+    [
+      1796447801,
+      "GEtTsYjCHdJZcr2hGHFsaeu69Sisp2ayJwewQBzGULPf",
+      -3.0152563910010506
+    ],
+    [
+      1796447772,
+      "132zPJVNcRyHkXFcwFfQvbR5BwaSbGYDzS13iC7EfyzD",
+      -2.13727617346415
+    ],
+    [
+      1796447682,
+      "Ht8CJAcZxizUWtMVFWvt6jA6ZRSQBHFqqk3sSt6EptQA",
+      -22.807556791809287
+    ],
+    [
+      1796447679,
+      "J3gf14j53Ci7VAVmxkszjwn2r7LAc7z8TKhcoACUfRd",
+      -0.046650959796113056
+    ],
+    [
+      1796447667,
+      "DkTPx27B1efG67bU1hS85Sj9QS9AJc1S6LHKAZZ4VRF3",
+      -4.209890137233306
+    ],
+    [
+      1796447664,
+      "BMgcChqk46hzPA5xbwjSJQa9cjEkfYSeqFkCzHsoMwfy",
+      -0.2558765608824195
+    ],
+    [
+      1796447658,
+      "4ePQH6SgrvgQroLnw1c6AJVY2Y2xLi1AWMyZEAX8HG1q",
+      4.258728973493136
+    ],
+    [
+      1796447562,
+      "FFhWsiqUpWgYxTUHn4Qx1xMXbjmqxWM3q9Yv1agEhcyB",
+      17.85814268524439
+    ],
+    [
+      1796447558,
+      "5iMEhVPLgojwjUHWWhgCPWkz3rRoYQkP95CC7xDsJpAV",
+      -27.67710838372348
+    ],
+    [
+      1796447536,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      1.9812945318439619
+    ],
+    [
+      1796447515,
+      "3NfXPhVEC4nEJn7d7yy8FdPD6EMKKJay6qCeRknh7MdD",
+      -9.738155656163837
+    ],
+    [
+      1796447442,
+      "Ek4xJ3RpXuC6giQ9dZM87AZoAuwFXLEBBFxrAdTYYubm",
+      -12.71534625804875
+    ],
+    [
+      1796447413,
+      "BDUg5baEbfw7LynbBQPT8RALSe3hoUphzcvqT88yx8gL",
+      -3.08103108856513
+    ],
+    [
+      1796447350,
+      "CBk3ghz693fMUpBXgBU3YRcMpaENv25Hncwj57DMA8qR",
+      -0.15139565438845212
+    ],
+    [
+      1796447262,
+      "Fmu4mT8u5qMKDmk7wmYywzRPu5AZsxozkp4CrUY64d7j",
+      -1.73388241455906
+    ],
+    [
+      1796447235,
+      "9szoj2cbY6Rbw44PL4skXzLZWcjdg9cLHJbGn9UamiTA",
+      -39.18734221979226
+    ],
+    [
+      1796447199,
+      "9mouXn1dVBMsNCY8YCDvypriYncpQQ1KG2NAPL36QdAR",
+      1.1338753191737712
+    ],
+    [
+      1796447191,
+      "9szoj2cbY6Rbw44PL4skXzLZWcjdg9cLHJbGn9UamiTA",
+      -243.9512974187797
+    ],
+    [
+      1796447176,
+      "HFX2dqzyQeRAdkjp41D4qThfsPPSyBDkVoruBr93zhY9",
+      5.840370547286705
+    ],
+    [
+      1796447174,
+      "FUEL3Te8gvaohxwQMapfMTeJVHh2z1BL9fvTCcHZeYEh",
+      -0.12826776602550458
+    ],
+    [
+      1796447174,
+      "7CKQGG3Fzq4TMVfhVE5R8uydfck8gPCTiUWYhmkhqkVA",
+      740.9761890252844
+    ],
+    [
+      1796447174,
+      "2QfBNK2WDwSLoUQRb1zAnp3KM12N9hQ8q6ApwUMnWW2T",
+      -0.0012213436314602063
+    ],
+    [
+      1796447174,
+      "DtvmxrTACskMG2W8a6KXgSemUfvyNVeQTgfpJoGvMVKx",
+      -30.823127024770102
+    ],
+    [
+      1796447111,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      19.701038172288197
+    ],
+    [
+      1796447056,
+      "BwriTDwfBZf7WPokQTWEP9LS5F9JT6Lj898vJSRDtQYe",
+      5.159691546640274
+    ],
+    [
+      1796447039,
+      "7R54jLVdruSSLH51bCbJV9DPNrE6VYKTG8JstmakhNtE",
+      -103.08788993361203
+    ],
+    [
+      1796447037,
+      "DpWjFMqVLhT14XGZDS7dvNTRqhHr8yecC9jfk6KZeRp9",
+      192.60920998851824
+    ],
+    [
+      1796447012,
+      "5wuoSbj4XAkn7LP2eWmadpU6wqRyjA2758aEExyGgxBT",
+      -31.149131811329024
+    ],
+    [
+      1796446904,
+      "3NfXPhVEC4nEJn7d7yy8FdPD6EMKKJay6qCeRknh7MdD",
+      1.1881917604267271
+    ],
+    [
+      1796446901,
+      "GEtTsYjCHdJZcr2hGHFsaeu69Sisp2ayJwewQBzGULPf",
+      3.01118223717847
+    ],
+    [
+      1796446900,
+      "3mi49tM9MpDq8P78yjsbq3dq94Y1Qm4e48GKEvtFbu2D",
+      -0.8849314065816073
+    ],
+    [
+      1796446893,
+      "H5BTA1fr3A5ZtsRtwd8xq3LQ3gdKM4HDqMDx6Xhs3SZs",
+      0.5687102483007369
+    ],
+    [
+      1796446893,
+      "9MEvpBDZty7wHs1taYcXb7HmyBzcJrkSP7KsjsAUmTpG",
+      0.5685976252959576
+    ],
+    [
+      1796446860,
+      "ARpznHvYmY6HrKfUZB8gXUs6bwwwp1x6Tpwcfg9tfbm4",
+      7.868218035012681
+    ],
+    [
+      1796446856,
+      "rxRJz2hdoP3vtcXy6neMtYvZiZqLs4CxeUMUzGV2hCK",
+      25.78654491019291
+    ],
+    [
+      1796446856,
+      "FHbUsvK1zc4HzLJkmQs3qrfQDN8NRyUwGYCk6t2qbp4P",
+      9.899478471891518
+    ],
+    [
+      1796446856,
+      "3oQoY6KRTFvCaBPopAE8aZcmvNTWX9BpbaTKES8QENqC",
+      9.404269134209965
+    ],
+    [
+      1796446856,
+      "2uEeHmtV4mu8FAaqAihd6sbudjqdCRGpRhbjYkvVWVNz",
+      22.08802122448047
+    ],
+    [
+      1796446856,
+      "AZBYepAetByivDKSu51bLwH384D6LfNLHgdyCP94ngEA",
+      7.987405752521836
+    ],
+    [
+      1796446856,
+      "8KZzyjcZ9CHxoMmiDRxPmhdwNT3JjAW8RvTH9RmfTRjk",
+      9.908452391944188
+    ],
+    [
+      1796446856,
+      "2Nzg3X6JuXULurfy8LVEfryiHLkSzzkjeszeNgawrtrs",
+      9.560867802732657
+    ],
+    [
+      1796446855,
+      "4D7Hfv3jC3fub7sgXBo6nvBTsqzPjszwtrX1D45vBoeF",
+      9.908452391944188
+    ],
+    [
+      1796446855,
+      "33SwwDunbpL7B4oUK3fjAprhLV1Qgs2zLgC8d96eoGav",
+      -13.061719275627707
+    ],
+    [
+      1796446855,
+      "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
+      -36.40504123953657
+    ],
+    [
+      1796446844,
+      "3NfXPhVEC4nEJn7d7yy8FdPD6EMKKJay6qCeRknh7MdD",
+      8.456531161432933
+    ],
+    [
+      1796446826,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -33.45117224145384
+    ],
+    [
+      1796446785,
+      "CpzqSPJgFLYFYn6auiyp5aR6rxh67EzWLuJ7AZ5c1YbB",
+      59.31438420231536
+    ],
+    [
+      1796446770,
+      "Gm8ZJDhq6oSix7gaaLxCQhBpMrPh15RPfKDUsX5soJK5",
+      28.324229806920695
+    ],
+    [
+      1796446769,
+      "3TMuH8jdV51ARhi5Xg7pAfRcXo7w1FsCpEbZe6NyhWLC",
+      4.0439082136253655
+    ],
+    [
+      1796446769,
+      "7YMh8bsV6Yd3ZzKpzpjHtHcoKF9wRxiWX3NXmmrq42a6",
+      4.803185598559115
+    ],
+    [
+      1796446769,
+      "n2A7QSTysdDgkZVW2JL7Fpq3fnjRCG1hrbivBpynmrg",
+      4.7441895205600195
+    ],
+    [
+      1796446769,
+      "3sCpghyrYrsuW5wMyzaNwruCE9nnLF1pUXsk26969Pk8",
+      7.369586332980773
+    ],
+    [
+      1796446769,
+      "EVHBKZ1VnYbWo9qPctw5D3YEkgim7yHADsaF5gT3KcNG",
+      35.86872812303642
+    ],
+    [
+      1796446768,
+      "2QfBNK2WDwSLoUQRb1zAnp3KM12N9hQ8q6ApwUMnWW2T",
+      0.0008345298637433788
+    ],
+    [
+      1796446768,
+      "5xoQ3xNqvyaB995HK8ktiGFRbCj6wk9Y9iZAGL4tQWCT",
+      56.663460998106316
+    ],
+    [
+      1796446768,
+      "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
+      0.03368591598400374
+    ],
+    [
+      1796446768,
+      "A5vwMZVPTEJ31HHpWRAhKAxyoM2SQqbzAnYHbfsbCm7x",
+      18.330390418393275
+    ],
+    [
+      1796446768,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -217.5702273471349
+    ],
+    [
+      1796446760,
+      "5oRoWGT6SGt2ja9AkJZ16jUiQDD8Khny8a4CXemW5Hfx",
+      0.045466480272499867
+    ],
+    [
+      1796446759,
+      "shakRDxyKwaBbduqZTZt8Q4etTALbDLnAANStv9TLH3",
+      0.014226519278774235
+    ],
+    [
+      1796446759,
+      "b619EzHShebQRX7oouwUD5fUo72ai8GgcMLAHkcqfG2",
+      0.0023629561287791413
+    ],
+    [
+      1796446759,
+      "GGEZ2xUH1LYH4WUgXNWoxTeUdeJt7iPRB5hdj9t4aDAY",
+      0.014157881436858956
+    ],
+    [
+      1796446759,
+      "5AHDVaz84iHGQvohKm7yjdWHWa1mW5J66BPezA9Zj7Hc",
+      -198.15938596109896
+    ],
+    [
+      1796446759,
+      "8L2y55D11k63CAftvW7uMM2mBhtMxLoLnivG9uY2bt8j",
+      0.0861520738829019
+    ],
+    [
+      1796446754,
+      "GPTdxtL8dBStJzNFJFLfqNY1WR29TK1sc9eGHk8RVMMM",
+      -321.5590214381793
+    ],
+    [
+      1796446740,
+      "GPTdxtL8dBStJzNFJFLfqNY1WR29TK1sc9eGHk8RVMMM",
+      -81.17568669401898
+    ],
+    [
+      1796446733,
+      "7H2e2qaXbcTtrKfrHLcRfE5LxrxgESozmf6VfrKvRdP2",
+      4.275309180844662
+    ],
+    [
+      1796446733,
+      "AvicUh8Rp5sHYrN1rCgNR2nPEgWezKFUgYvV9sq8D8ok",
+      5.084111701678333
+    ],
+    [
+      1796446733,
+      "DBKtqT6jN7Achfu9NYTrPyBsZspqDWss67GSEQt6ABBD",
+      6.60357481609058
+    ],
+    [
+      1796446732,
+      "8urmsd4yUnH5fnuLy1S1U3muJgS2mdhhc2pg2T1awovR",
+      -3.158882304746942
+    ],
+    [
+      1796446700,
+      "26iZkL35n9i4Db26pXrNB1eBUvEkwiVSG6PxRh9ydGL8",
+      125.91651744008574
+    ],
+    [
+      1796446674,
+      "9ZTZ6a5VAtWLe1Ct6wugCo8MnwefJqqcoNj2WgTkeYvu",
+      5.833841992700968
+    ],
+    [
+      1796446669,
+      "51Hdqgi9iFsgyejrYKJoJgdFXRU6CCM2hSprGtBj3iqp",
+      -6.677702507210926
+    ],
+    [
+      1796446653,
+      "PGzFdd8itzrHuuYVx9WygMRYwu8DWj2HagEyrNGFmLn",
+      3.2147672633760997
+    ],
+    [
+      1796446653,
+      "EmCqMYFrxGZUZjxekQxvr6M6DDBAMCpEvVmcnTVWx6jL",
+      7.9235776152552235
+    ],
+    [
+      1796446653,
+      "3jRwKwBhKpvV7FB432d57Jbv6E2jeSabhNDDujy8v9HC",
+      -5.167984969774738
+    ],
+    [
+      1796446603,
+      "ADVkU3C8sE7VZY6JnkExNuwisKMurTNPNQKXif8pBiNj",
+      -5.9375376362633245
+    ],
+    [
+      1796446587,
+      "CLvNbU9bWDSzyVsMWa8k6KWpt6q5sYSVc1q9Qix61mta",
+      151.30052476754736
+    ],
+    [
+      1796446576,
+      "G7pjhdkYvqh7TQuEXYyiM85iPZwF7bKRaGPvfkxKM7Rz",
+      2.820723948216775
+    ],
+    [
+      1796446572,
+      "AzGYpmcbLAb3YYtAkTVsdaGnFraK2f6Tc42WF5ojNUjo",
+      -30.417914006103402
+    ],
+    [
+      1796446545,
+      "3Q8c23yeQrkUZ3f7HeYs8RHcvyaqzzXSbXn5A8Zf5YrA",
+      -2.7992491064899996
+    ],
+    [
+      1796446542,
+      "HAWK3BVnwptKRFYfVoVGhBc2TYxpyG9jmAbkHeW9tyKE",
+      -1.1528337595690004
+    ],
+    [
+      1796446522,
+      "HAWK3BVnwptKRFYfVoVGhBc2TYxpyG9jmAbkHeW9tyKE",
+      -4.180042932092538
+    ],
+    [
+      1796446522,
+      "HAWK3BVnwptKRFYfVoVGhBc2TYxpyG9jmAbkHeW9tyKE",
+      -1.3871100285731839
+    ],
+    [
+      1796446517,
+      "GgGap6tiUKhD8XeUZaHpVB3rerb3zKWNouWQJHozDujt",
+      0.006961682137167251
+    ],
+    [
+      1796446517,
+      "CsjwNR4EQVeGzpHSqTLs1ptBMfu1PZjNap3RaUjsY6c4",
+      16.97131491206977
+    ],
+    [
+      1796446517,
+      "LkPfYzDF5SzR6QsZWJmF9YwLmbycXugTMCvsR2KKJzi",
+      1.1301459368547524
+    ],
+    [
+      1796446517,
+      "75tFzvZoUuRCofbUfEpgaWgk54ZpZNjmihyVkc67xNNM",
+      1.1301459368547524
+    ],
+    [
+      1796446516,
+      "A5vwMZVPTEJ31HHpWRAhKAxyoM2SQqbzAnYHbfsbCm7x",
+      0.11967164225784717
+    ],
+    [
+      1796446516,
+      "kassMNS15tTRwejZBkrtECwEk7ZYDeC5gMHMRGhBS1M",
+      0.12101537766962552
+    ],
+    [
+      1796446516,
+      "C39ohmu1fxbQubgW9JVgDBHrKzgvr7RNrySdntdzfTyW",
+      0.08370823174657996
+    ],
+    [
+      1796446516,
+      "B7rC5UF4EJAa841cJkB13PbKvBu1KQXC2WJsxtK2PZ3r",
+      0.26641252496759166
+    ],
+    [
+      1796446516,
+      "A5vwMZVPTEJ31HHpWRAhKAxyoM2SQqbzAnYHbfsbCm7x",
+      0.03425714037499603
+    ],
+    [
+      1796446516,
+      "MriyaNN8TMp6qRWjfr723PK7xgQK7yCt7Kg2v2PQu7X",
+      -1222.700805302809
+    ],
+    [
+      1796446482,
+      "43gAq8hHZH8RJNGCkm1SNYz6MT2HUVz6Mwn6HgUZdKN6",
+      0.19661021987058813
+    ],
+    [
+      1796446460,
+      "43gAq8hHZH8RJNGCkm1SNYz6MT2HUVz6Mwn6HgUZdKN6",
+      0.28614198729402174
+    ],
+    [
+      1796446423,
+      "GPTdxtL8dBStJzNFJFLfqNY1WR29TK1sc9eGHk8RVMMM",
+      -141.71091319062177
+    ],
+    [
+      1796446416,
+      "GPTdxtL8dBStJzNFJFLfqNY1WR29TK1sc9eGHk8RVMMM",
+      -142.70789546666467
+    ],
+    [
+      1796446414,
+      "GB4xHBNx7RWnRkQed7zPcTYVzvNKZjHqZFh9Mysfha6M",
+      -13.386137611358276
+    ],
+    [
+      1796446407,
+      "Dc9Zj15AxbmsGEyvPAZpoh4gkhjY11VBMNmptXEAHZK2",
+      -7.781621464649492
+    ],
+    [
+      1796446385,
+      "AEF3GLvYoZUpCZ9SM8UaujZLYkLLHAbboTt4yzWCLwFN",
+      -4.343043577109213
+    ],
+    [
+      1796446361,
+      "4LgjzvWvakqt8sJCsLBHa9i6HTNinzS4VPxpHy9eXFBY",
+      -2.19888373925171
+    ],
+    [
+      1796446358,
+      "Q3raUP7xMxx3WMK5wT18dEmw2a63jvsfaELzBtTJfp6",
+      16.89257292387083
+    ],
+    [
+      1796446353,
+      "EwkLVVYinDFz8xSpXrXy9Z67zrxuBraZspvMoM6FJQ9",
+      24.1631607303776
+    ],
+    [
+      1796446352,
+      "BUSKMzedNNjBKEgurKqHPr7WXJeMubkzGUwa4t1jBiGu",
+      483.89861681319366
+    ],
+    [
+      1796446352,
+      "F1aeaWYLWG5tn7NxGq7jCUWctTwFgtjuTCVm5WSvesMm",
+      -41.162664956909396
+    ],
+    [
+      1796446276,
+      "6sZeAupcoPEuxPpw3isMwbpUGxUEZ4qUNoPZ149Aqy9y",
+      -0.9798784468205154
+    ],
+    [
+      1796446271,
+      "6sZeAupcoPEuxPpw3isMwbpUGxUEZ4qUNoPZ149Aqy9y",
+      0.9906910101249857
+    ],
+    [
+      1796446260,
+      "GGEZ2xUH1LYH4WUgXNWoxTeUdeJt7iPRB5hdj9t4aDAY",
+      0.056521577971798354
+    ],
+    [
+      1796446235,
+      "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+      11.367296948020789
+    ],
+    [
+      1796446225,
+      "HYg1ua9VQZMse5PqZzknWhCTjuQNVtcibttMFcFepjpb",
+      -2.7728754049901982
+    ],
+    [
+      1796446198,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      3.902608995406245
+    ],
+    [
+      1796446173,
+      "43gAq8hHZH8RJNGCkm1SNYz6MT2HUVz6Mwn6HgUZdKN6",
+      19.704985850950308
+    ],
+    [
+      1796446146,
+      "HAWK3BVnwptKRFYfVoVGhBc2TYxpyG9jmAbkHeW9tyKE",
+      4.505211756220432
+    ],
+    [
+      1796446144,
+      "G7pjhdkYvqh7TQuEXYyiM85iPZwF7bKRaGPvfkxKM7Rz",
+      2.8270117875690106
+    ],
+    [
+      1796446143,
+      "GGEZ2xUH1LYH4WUgXNWoxTeUdeJt7iPRB5hdj9t4aDAY",
+      0.056495352272402925
+    ],
+    [
+      1796446141,
+      "5oRoWGT6SGt2ja9AkJZ16jUiQDD8Khny8a4CXemW5Hfx",
+      0.05278598663301658
+    ],
+    [
+      1796446136,
+      "GGEZ2xUH1LYH4WUgXNWoxTeUdeJt7iPRB5hdj9t4aDAY",
+      0.05652875792177938
+    ],
+    [
+      1796446136,
+      "6FFEYx5wkCh448Hf2ZQwVSpGBg7xLGCjmAD7L3m8EhoR",
+      -41.81847238065142
+    ],
+    [
+      1796446132,
+      "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
+      0.008270764864372612
+    ],
+    [
+      1796446132,
+      "6nRjkx3h1Tw1vxn93eTtgf9pL8P17Mu2sEiynNVHTC8n",
+      0.08263473498113064
+    ],
+    [
+      1796446132,
+      "5AHDVaz84iHGQvohKm7yjdWHWa1mW5J66BPezA9Zj7Hc",
+      -211.14922025651333
+    ],
+    [
+      1796446086,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      5.8460681437930875
+    ],
+    [
+      1796446054,
+      "scJar98sxPJxcKdFZ3NmAudzoxsSn5jtffVTcEWJhvm",
+      -5.397489095716691
+    ],
+    [
+      1796446054,
+      "A5vwMZVPTEJ31HHpWRAhKAxyoM2SQqbzAnYHbfsbCm7x",
+      0.02357493228537112
+    ],
+    [
+      1796446025,
+      "CkuX9UTy1ibffSsBTDajsYpZ2YEHyKXthGpd5AnKjAmg",
+      -4.798058544666896
+    ],
+    [
+      1796445997,
+      "8KJTD7qM1L2btnjd2mYcnXBXP1AcrnPuw6XZJ3Zh3FxG",
+      -23.53662257192785
+    ],
+    [
+      1796445997,
+      "2jHG3RfsAPbELuds9BwvhiUrcYK8ZXtc9hSoM48gLEDX",
+      -8.425859914780075
+    ],
+    [
+      1796445997,
+      "2sEXVQbpCj95s1PHPThbo9Q8wtYhpwL3fGeABMo5sQTQ",
+      -10.370392290065732
+    ],
+    [
+      1796445994,
+      "iis8EMVJNy7vTqNxhhpERDtPQG2qZY3LkZ87zqHx9Lv",
+      -45.39611586395873
+    ],
+    [
+      1796445979,
+      "6bisSEkC9MdyE5jyG4U4PVUJyFfXuJskkGRfFep8zNoc",
+      -0.9777382152470427
+    ],
+    [
+      1796445974,
+      "FNhV4NLPrkJqcCdWE6k7HJmEf5DGdcbSyBfFggAXhaKf",
+      -8.702738441461612
+    ],
+    [
+      1796445974,
+      "6bisSEkC9MdyE5jyG4U4PVUJyFfXuJskkGRfFep8zNoc",
+      0.9900374157441244
+    ],
+    [
+      1796445940,
+      "43gAq8hHZH8RJNGCkm1SNYz6MT2HUVz6Mwn6HgUZdKN6",
+      -21.64670324883944
+    ],
+    [
+      1796445872,
+      "CQzPPronYWuHLRZpEfoUp3oSamd2JXzpXEUdxed2VYq5",
+      73.71056453203387
+    ],
+    [
+      1796445868,
+      "27gc4NcVLczqZHMPqeZSUs8FtNgq5NwxFifwzwpMqmC7",
+      33.13505001516374
+    ],
+    [
+      1796445830,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -106.4970275107727
+    ],
+    [
+      1796445805,
+      "BVPvUcrhNLp9m5xiXn4AXXvAtFNMxRvZTDaRjpUs6ZWH",
+      31.67863991031694
+    ],
+    [
+      1796445797,
+      "FRwWujxwuMpGWBeanHtRsHJgokuBWMRvXLpduu7WbjPs",
+      -1.4536720800353546
+    ],
+    [
+      1796445783,
+      "A7Wq6wmMyCMa3JwJosbzY2MmQgXhDFnY79T1sNYLWN7T",
+      -38.03408866951676
+    ],
+    [
+      1796445774,
+      "3b86h1T3PDaK6uXEDkeeJfnWhsgthKDB1BoT167VKXhr",
+      -56.697642210123774
+    ],
+    [
+      1796445723,
+      "Hr9szuYMcXEoRHpRKkdh5FtEJ4KTMNmvDqNvUWmCh1AW",
+      -43.807929257679135
+    ],
+    [
+      1796445715,
+      "6qcFNvF9fUmSSPr3aVwFJD5frUBHnwgiVA8nZxwcKjj9",
+      10.414985270975714
+    ],
+    [
+      1796445704,
+      "8UjfVYyJriQogbNjt9enWauaHYHH3iiYVAyeLRsoVJq5",
+      -12.090276116116039
+    ],
+    [
+      1796445683,
+      "BidVsjacFjaWb47A1ivHA87m5DUBUrxGYEb3qsgcU95y",
+      1.8136308541262212
+    ],
+    [
+      1796445642,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -4.76750726494184
+    ],
+    [
+      1796445598,
+      "ARpznHvYmY6HrKfUZB8gXUs6bwwwp1x6Tpwcfg9tfbm4",
+      108.78327224067174
+    ],
+    [
+      1796445591,
+      "H6EtpNNizCppByyt5Jj5bmpm1GN9MMpBoycBzDhiWrQS",
+      -182.57659635605484
+    ],
+    [
+      1796445584,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      4.874808145535861
+    ],
+    [
+      1796445578,
+      "H6CYvoFwzAZaKdDoz2HNUmkgmm6BFuZHtBZEuCfUwtCN",
+      4.869775581007808
+    ],
+    [
+      1796445552,
+      "6qcFNvF9fUmSSPr3aVwFJD5frUBHnwgiVA8nZxwcKjj9",
+      26.973180883974923
+    ],
+    [
+      1796445550,
+      "CnZCdrH3Y6vmdboR2nTjAV9gLHx5dJ1zMzoJnApxXunG",
+      -3.9436572067979574
+    ],
+    [
+      1796445544,
+      "9n9YUBwjmKPCG4vAuFPyMpGYFpKYFgti64GGChFf7om2",
+      -4.663386036162815
+    ],
+    [
+      1796445532,
+      "7eYj3TZPwu4YBVZMLdbWkD3Z38CnwqzaQnz2fTBD5MjQ",
+      3.399075098363328
+    ],
+    [
+      1796445517,
+      "8UFYRS4Qvg5BnnXC993aHiuhYAdMPfUAWew6gPwMWdqU",
+      -132.97745824879965
+    ],
+    [
+      1796445509,
+      "Af4faBUimexKY9LdKAchScmwrUsbDoz7wn2BMorrFogf",
+      -191.31031518132005
+    ],
+    [
+      1796445485,
+      "ARpznHvYmY6HrKfUZB8gXUs6bwwwp1x6Tpwcfg9tfbm4",
+      112.64558816452524
+    ],
+    [
+      1796445470,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      5.071112501053257
+    ],
+    [
+      1796445468,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      2.633218743354115
+    ],
+    [
+      1796445454,
+      "BW1aBCGEb6sJFHyt1MoDJcoAE6ZKGrZdNDXn9KsDdvvK",
+      23.758832452882746
+    ],
+    [
+      1796445451,
+      "5cE4X36WzKXH1vGovyGT2xsa9cJNAiBY47CGYCLGZRei",
+      71.27838171536868
+    ],
+    [
+      1796445446,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      -7.683418749742098
+    ],
+    [
+      1796445441,
+      "BVPvUcrhNLp9m5xiXn4AXXvAtFNMxRvZTDaRjpUs6ZWH",
+      70.43777549884713
+    ],
+    [
+      1796445434,
+      "147HYnHqXM9Ns8EzfTGqrwGr2MyaP3r5uRV5ve6QA8Fr",
+      -19.852353597728005
+    ],
+    [
+      1796445406,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      -7.359166866201226
+    ],
+    [
+      1796445402,
+      "GTqBcwyZcGKUQp1PwreLaQYh125CpHKwPNehbFN5fRSF",
+      -60.93569935881409
+    ],
+    [
+      1796445391,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      40.93466335690738
+    ],
+    [
+      1796445388,
+      "HpTcuSZkTyFYBGJyVd6fT6XR8teDpHfeZGKF8LwwXE7c",
+      0.2945355081100224
+    ],
+    [
+      1796445382,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -2.08323556825628
+    ],
+    [
+      1796445377,
+      "27gc4NcVLczqZHMPqeZSUs8FtNgq5NwxFifwzwpMqmC7",
+      19.4897243604496
+    ],
+    [
+      1796445377,
+      "HPUkzN5d7n9WtmoFoa6UTXpRDn4f8bmvLL6H1CwuzCa7",
+      4.872405064157294
+    ],
+    [
+      1796445363,
+      "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
+      -51.20058578301892
+    ],
+    [
+      1796445301,
+      "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+      -1.0877182478636642
+    ],
+    [
+      1796445284,
+      "CoAjARagnZDfu4yueK9b8Li9gM7pD76v77TXtgw5TdHT",
+      -11.6685165536297
+    ],
+    [
+      1796445277,
+      "36Qsh5QTDRgvtNjw9JL8JNQuf3Gs8t4xKG5fniVKy8fg",
+      -0.5704260128449122
+    ],
+    [
+      1796445268,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -4.9804081185399225
+    ],
+    [
+      1796445251,
+      "CBk3ghz693fMUpBXgBU3YRcMpaENv25Hncwj57DMA8qR",
+      4.130607927614023
+    ],
+    [
+      1796445231,
+      "5AHDVaz84iHGQvohKm7yjdWHWa1mW5J66BPezA9Zj7Hc",
+      137.51319327813187
+    ],
+    [
+      1796445209,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -3.006273776089535
+    ],
+    [
+      1796445201,
+      "Cc5M6mecyBKjdrjnvreuANqhMBdLeU7RZNzoSEh2Rnfc",
+      206.87892601926808
+    ],
+    [
+      1796445187,
+      "Go8dMup1rrrAbch8mVzmcUHNmCbUtV8pojuBv87SkQdj",
+      -61.98506061239379
+    ],
+    [
+      1796445187,
+      "8BKWiAymDH2NC91cFsNShzT2ptZi9TjxZGepih4C2kYY",
+      -62.156731885583625
+    ],
+    [
+      1796445180,
+      "BeFH6ymsn2Y3TN81Cv4gN6nMusXMcThfXMHfeCNaq6uh",
+      4.873401975632833
+    ],
+    [
+      1796445161,
+      "zmpMLRAH2Nt5ZDaax1jXH9QdmVRzw7rHm84sKpZa6wy",
+      -8.93361388767793
+    ],
+    [
+      1796445122,
+      "HPGLHXcXrvM8LmJvFGFZhWrpGSgNczwaAP37KQxfDkYu",
+      18.46722478630193
+    ],
+    [
+      1796445117,
+      "3XLY4ZwWhVNQ1XQv5uzfnKW4MfSdPvSkttNRiRsiFegF",
+      0.8502176783591339
+    ],
+    [
+      1796445099,
+      "27AC8ptDrA6Ti6tfNmg1ffHFb9tfKHTBj8qW7Hew8CoT",
+      -16.291472386331566
+    ],
+    [
+      1796445091,
+      "F1qBXTiApitu7KuW2v6gwx83V4RG8JZV3CpZBVVEWTi2",
+      2.7354166110740805
+    ],
+    [
+      1796445090,
+      "6Wtk7f8uhFrW5T8FePZefAK59n7orNfE5YNEo9kf8m25",
+      -3.8246277316036528
+    ],
+    [
+      1796445071,
+      "Dmo6u1ZvadKMX9BQT29Ex15fsxQLZcijFQQBgMwHfLPH",
+      5.158133218404758
+    ],
+    [
+      1796445032,
+      "Dmo6u1ZvadKMX9BQT29Ex15fsxQLZcijFQQBgMwHfLPH",
+      57.42092416348095
+    ],
+    [
+      1796445004,
+      "E5d3XF848iAuG5JSpysu8joN5AwJLz4Cns4YjFedGqHn",
+      -94.43449535016468
+    ],
+    [
+      1796444982,
+      "7hYWWo1EuynboNz3isCp1217FfqzqLdCRt5LVy4WZhEo",
+      -2.741247585612675
+    ],
+    [
+      1796444963,
+      "gq4nF5ZsVs971EnCWG61LdGEXjR8Df8ESmPuiiXdHiP",
+      -10.223147485868592
+    ],
+    [
+      1796444937,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      19.49477596482654
+    ],
+    [
+      1796444903,
+      "EhJuTqiE4EHQCgC2jf3UMkS6ZDCZvM4oQ3pvybTQW5uM",
+      -30.370411583855418
+    ],
+    [
+      1796444868,
+      "6o8ZnoAhr1CYy6VTnjrDEH1vpCqTqnqCHNwWEDhnzYVt",
+      -29.79933753837698
+    ],
+    [
+      1796444867,
+      "3XGkUtCGQMV1gd6Q32fvqCyMm14pjc7HFKRPccDjGQD1",
+      -4.981906041273333
+    ],
+    [
+      1796444856,
+      "5yGFyyRnFeG2wD9d9TPTagDffqrtdvjLyfJyMeBYRXGN",
+      70.0273317935083
+    ],
+    [
+      1796444799,
+      "67VEYk75g5gX5CsYQg1GeUSzfJFots3vABSSTGoWjEie",
+      7.986890429630511
+    ],
+    [
+      1796444795,
+      "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+      -500.6900617375686
+    ],
+    [
+      1796444789,
+      "J8W8Lcyyj6wjBMUo6VuiLw4d8iBrpgzCGWXaExCc5XR1",
+      -14.157866433000404
+    ],
+    [
+      1796444786,
+      "2uEeHmtV4mu8FAaqAihd6sbudjqdCRGpRhbjYkvVWVNz",
+      -8.965025936844512
+    ],
+    [
+      1796444779,
+      "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
+      33.03827365381483
+    ],
+    [
+      1796444767,
+      "82vDRwsebqxJWJPcnT9w6ECny8r2ry5EovP4Dkkt6phB",
+      48.16721740489409
+    ],
+    [
+      1796444762,
+      "9NtMhtNSqbUWigcDCRs4AktrdLj4JM4YNJwLmevBquiw",
+      9.538102967003086
+    ],
+    [
+      1796444752,
+      "2VMSxWWYsHyKvigS4h998qFARCXnbrbJ8xYEnHCGBuY5",
+      1.5299276651332898
+    ],
+    [
+      1796444737,
+      "B8ECJugvpR4ZyH6kuHojD3w4WDtrrjjSsjeUNwHTA3Sh",
+      -57.94162146937859
+    ],
+    [
+      1796444712,
+      "H3LQKLRRGuBqdccAxMQ2n5s8th4hgn4AwD138eK548SY",
+      -0.001335931270445852
+    ],
+    [
+      1796444710,
+      "2VMSxWWYsHyKvigS4h998qFARCXnbrbJ8xYEnHCGBuY5",
+      193.86312343300844
+    ],
+    [
+      1796444707,
+      "H3LQKLRRGuBqdccAxMQ2n5s8th4hgn4AwD138eK548SY",
+      -0.00070266180779058
+    ],
+    [
+      1796444704,
+      "H3LQKLRRGuBqdccAxMQ2n5s8th4hgn4AwD138eK548SY",
+      -0.0007026544852114607
+    ],
+    [
+      1796444702,
+      "H3LQKLRRGuBqdccAxMQ2n5s8th4hgn4AwD138eK548SY",
+      -0.0007024739409432454
+    ],
+    [
+      1796444699,
+      "H3LQKLRRGuBqdccAxMQ2n5s8th4hgn4AwD138eK548SY",
+      -0.0007021387537827926
+    ]
+  ],
+  "generatedAt": "2026-12-05T05:54:52.774Z",
+  "source": {
+    "coingecko": "public",
+    "coingeckoCalls": 3
+  }
+}

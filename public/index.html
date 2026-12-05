@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Headcount: how many people really trade a Solana token</title>
+  <meta name="description" content="Trending counts trades. Headcount counts people. CoinGecko trade data and Solana wallet history turned into one number you can share." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28" /><span>Headcount</span></a>
+    <nav><a href="#league">Today's league</a><a href="https://github.com/rimurut12x-droid/headcount" target="_blank" rel="noopener">GitHub</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Trending counts trades.<br /><em>Headcount counts people.</em></h1>
+      <p class="lede">A token with 300 trades in an hour can be 200 traders or 3 wallets talking to each other. Headcount reads a token's latest trades from CoinGecko, weighs every wallet by its share of the volume, and looks up the biggest ones on Solana: how old they are and who funded them.</p>
+      <form id="form" class="form">
+        <input id="mint" autocomplete="off" spellcheck="false" placeholder="Paste a Solana token address" required />
+        <button class="btn primary" type="submit">Count the people</button>
+      </form>
+      <div class="quick">Or: <button class="chip" id="example" type="button">See an example</button> <span id="league-chips"></span></div>
+    </section>
+
+    <div id="busy" class="card busy" hidden><div class="bar"><i></i></div><p id="busy-text"></p></div>
+    <div id="error" class="error" hidden></div>
+
+    <section id="result" hidden>
+      <div class="card headline">
+        <div class="tok" id="tok"></div>
+        <div class="hc">
+          <div class="hc-num" id="hc-num"></div>
+          <div class="hc-label"><span id="hc-verdict"></span><small>effective headcount: wallets weighted by their share of the volume</small></div>
+        </div>
+        <p class="story" id="story"></p>
+        <div class="actions"><button class="btn ghost" id="copy-story" type="button">Copy this paragraph</button></div>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="card">
+        <h3>Who did the volume</h3>
+        <div class="share" id="share"></div>
+        <p class="small">Each block is one wallet's share of the volume in the window. Grey: everyone else.</p>
+      </div>
+
+      <div class="card">
+        <h3>Every trade, by wallet</h3>
+        <div id="chart"></div>
+        <p class="small">One dot per trade, size on a log scale. Colored rows are the 5 biggest wallets; grey dots are everyone else. Filled: buy. Ring: sell.</p>
+      </div>
+
+      <div class="card">
+        <h3>The biggest wallets, read on Solana</h3>
+        <div class="scroll"><table id="wallets"></table></div>
+        <p class="small" id="wallets-note"></p>
+      </div>
+
+      <div class="card">
+        <h3>Share or embed it</h3>
+        <p class="small">A live card that updates every time it is loaded. Paste the Markdown into a newsletter, a blog or a README.</p>
+        <img id="card-img" alt="Headcount card" />
+        <pre id="embed-md" class="code"></pre>
+        <div class="actions"><button class="btn ghost" id="copy-embed" type="button">Copy embed</button><a class="btn ghost" id="card-link" target="_blank" rel="noopener">Open card</a></div>
+      </div>
+      <p class="attr" id="attr"></p>
+    </section>
+
+    <section id="league" class="card league" hidden>
+      <h3 id="league-title">Today's league</h3>
+      <p class="small" id="league-sub"></p>
+      <div class="scroll"><table id="league-table"></table></div>
+    </section>
+  </main>
+
+  <footer class="foot">Headcount is read-only: it never signs or trades. Market data provided by <a href="https://www.coingecko.com?utm_source=headcount&utm_medium=referral" target="_blank" rel="noopener">CoinGecko</a>. Not financial advice. MIT licensed.</footer>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

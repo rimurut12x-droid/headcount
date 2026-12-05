@@ -1,0 +1,14 @@
+{
+  "name": "headcount",
+  "version": "1.0.0",
+  "description": "How many people are really trading a Solana token. CoinGecko trades plus Solana wallet history.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/",
+    "check": "node scripts/check.mjs",
+    "league": "node scripts/league.mjs"
+  }
+}
