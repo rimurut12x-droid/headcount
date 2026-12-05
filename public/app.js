@@ -103,18 +103,20 @@ function renderWallets(r) {
   const prof = new Map((r.wallets?.profiles || []).map((p) => [p.wallet, p]));
   const clusters = r.wallets?.clusters || [];
   const funderIdx = new Map(clusters.map((c, i) => [c.funder, i + 1]));
+  const busyF = new Set((r.wallets?.viaBusy || []).map((c) => c.funder));
   $('#wallets').innerHTML = `<tr><th>#</th><th>Wallet</th><th>Share</th><th>Volume</th><th>Trades</th><th>Buys / sells</th><th>Same size</th><th>On Solana</th></tr>` + r.crowd.top.slice(0, 8).map((x, i) => {
     const p = prof.get(x.wallet);
     const tags = [];
     if (x.roundTrip) tags.push('<span class="tag rt">round trip</span>');
     if (p?.young) tags.push('<span class="tag young">new wallet</span>');
     if (p?.clustered) tags.push(`<span class="tag cluster">funder ${funderIdx.get(p.funder)}</span>`);
+    else if (p?.funder && busyF.has(p.funder)) tags.push('<span class="tag rt">funded by an exchange or service</span>');
     const sol = !p ? '–' : p.error ? 'lookup failed' : p.full ? '1,000+ recent txs' : `${p.sigs} txs, first ${age(p.ageSec) ? age(p.ageSec) + ' ago' : 'unknown'}`;
     return `<tr><td>${i < 5 ? `<span class="swatch" style="background:${TOP[i]}"></span>` : ''}${i + 1}</td><td class="mono"><a href="https://solscan.io/account/${x.wallet}" target="_blank" rel="noopener">${short(x.wallet)}</a>${tags.join('')}</td><td>${f(x.sharePct, 1)}%</td><td>${usd(x.usd)}</td><td>${x.trades}</td><td>${x.buys} / ${x.sells}</td><td>${x.repeatedSize >= 3 ? `${x.repeatedSize}×` : '–'}</td><td>${sol}</td></tr>`;
   }).join('');
   $('#wallets-note').textContent = clusters.length
     ? `Same funder: ${clusters.map((c, i) => `funder ${i + 1} (${short(c.funder)}) sent the first SOL to ${c.wallets.length} of these wallets`).join('; ')}. "New wallet": first transaction less than 7 days ago.`
-    : '"New wallet": first transaction less than 7 days ago. "Same funder" would mark top wallets whose first SOL came from the same address; none here.';
+    : `"New wallet": first transaction less than 7 days ago. "Same funder" would mark top wallets whose first SOL came from the same address; none here.${busyF.size ? ` ${r.wallets.viaBusyWallets} got their first SOL from the same busy address (1,000+ transactions in under 3 days: an exchange or a service), which is not a red flag on its own.` : ''}`;
 }
 
 async function league() {

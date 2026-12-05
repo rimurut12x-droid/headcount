@@ -19,7 +19,29 @@ Built for **Long Tail: a CoinGecko API hackathon on Solana**, Analytics, Data & 
 track. Everything here was built from 5 Dec 2026. It is read-only: it never signs, trades or
 holds funds.
 
-<!-- LEAGUE -->
+## What it found on today's trending tokens
+
+`npm run league` on CoinGecko's trending Solana pools (5 Dec 2026, 06:20 UTC, 19 tokens,
+public API). For each token, its deepest pool's latest 300 trades:
+
+- The median token's latest trades came from **149 wallets**, but its **effective headcount
+  was 11.4**. The top 5 wallets did **51%** of the volume.
+- **5 of 19** tokens had an effective headcount under 10. $TRUMP's USDC pool: 49 wallets,
+  headcount **2.0**, the top 5 wallets 95% of the volume, nearly all of it wallets that
+  bought and sold in the same window.
+- **8 of the 152** biggest wallets looked up on Solana were less than a week old.
+- The example in the app, a second token called QI (`9xtn…pump`): 300 trades in 2 minutes
+  from 56 wallets, headcount **4.0**; 3 of its top 8 wallets are under a week old, and 6 got
+  their first SOL from the same busy address, which Headcount recognises as an exchange or a
+  service rather than calling it a cluster. CoinGecko counts 16,114 traders for it over 24
+  hours, at $76 and 15.5 trades each.
+
+![League](docs/screenshot-league.png)
+
+Full table and one paragraph per token: [docs/REPORT.md](docs/REPORT.md). Auto-written X
+thread: [docs/THREAD.md](docs/THREAD.md).
+
+![Embeddable card](docs/screenshot-card.png)
 
 ## What you get
 
@@ -35,7 +57,9 @@ holds funds.
   trip), 5+ trades (busy), the same order size 3+ times (metronome).
 - **Solana wallet checks** for the 8 biggest wallets: first transaction we can see (wallets
   under a week old are flagged) and the address that sent their first SOL. Two big wallets
-  funded by the same address are flagged as a cluster.
+  funded by the same address are flagged as a cluster, unless that funder sends 1,000+
+  transactions in under 3 days: then it is an exchange or a service, and it is shown as
+  such instead of as a red flag.
 - **An embeddable card**: `/card/<mint>.svg` is a live 1200×630 image that recomputes when it
   is loaded (cached 5 minutes). Paste it into a newsletter, blog or README:
   `[![headcount](https://your-host/card/<mint>.svg)](https://your-host/?mint=<mint>)`.
@@ -69,6 +93,8 @@ For the 8 biggest wallets in the window (`src/solana.mjs`):
 - `getTransaction` (jsonParsed) on that first transaction: the System Program transfer (or
   account creation) that funded the wallet, which gives the funder address. Big wallets that
   share a funder are clustered.
+- `getSignaturesForAddress` on a shared funder: 1,000+ transactions in under 3 days marks it
+  as an exchange or a service, so wallets it funded are not called a cluster.
 
 ## Run it
 

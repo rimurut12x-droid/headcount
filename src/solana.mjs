@@ -51,3 +51,10 @@ export async function walletProfile(wallet, { limit = 1000 } = {}) {
   }
   return { wallet, sigs: sigs.length, full, firstSeen: oldest?.blockTime ?? null, funder };
 }
+
+/** A funder with 1,000+ transactions in under 3 days behaves like an exchange or a service. */
+export async function isBusyFunder(address) {
+  const sigs = (await rpc('getSignaturesForAddress', [address, { limit: 1000 }])) || [];
+  if (sigs.length < 1000) return false;
+  return (sigs[0].blockTime || 0) - (sigs[sigs.length - 1].blockTime || 0) < 3 * 86400;
+}

@@ -113,7 +113,7 @@ const thread = [
   `1/ How many people are really trading today's trending Solana tokens? I counted ${summary.tokens} of them with CoinGecko trade data and Solana wallet history. 🧵`,
   `2/ The median token's last trades came from ${f(summary.medianWallets)} wallets. But weighted by volume, the effective headcount is ${f(summary.medianEffective, 1)}. The top 5 wallets do ${f(summary.medianTop5SharePct)}% of the volume.`,
   fewest ? `3/ Fewest people: $${fewest.symbol}. ${fewest.wallets} wallets, effective headcount ${f(fewest.effective, 1)}. Top 5 wallets: ${f(fewest.top5SharePct)}% of the volume.` : null,
-  `4/ ${summary.youngOfChecked[0]} of the ${summary.youngOfChecked[1]} biggest wallets I looked up on Solana are less than a week old. ${summary.withClusters} tokens have top wallets that got their first SOL from the same address.`,
+  `4/ ${summary.youngOfChecked[0]} of the ${summary.youngOfChecked[1]} biggest wallets I looked up on Solana are less than a week old.${summary.withClusters ? ` ${summary.withClusters} tokens have top wallets that got their first SOL from the same address.` : ' Where top wallets share a funder today, it is an exchange or a service, not one person.'}`,
   `5/ "Trending" counts trades. Headcount counts people. Check any token yourself: github.com/rimurut12x-droid/headcount (data: @coingecko_api, built for @superteam Long Tail).`,
 ].filter(Boolean);
 writeFileSync(new URL('../docs/THREAD.md', import.meta.url), `# Auto-written X thread (${when} UTC)\n\n${thread.join('\n\n')}\n`);

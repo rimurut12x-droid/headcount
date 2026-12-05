@@ -107,10 +107,13 @@ export function day(pool) {
  * Wallet profiles from Solana for the biggest traders.
  * profile: { wallet, sigs, full (hit the page limit, so older than we can see), firstSeen (unix s|null), funder (address|null) }
  */
-export function walletFlags(profiles, { now = Math.floor(Date.now() / 1000), youngSec = 7 * 86400 } = {}) {
+export function walletFlags(profiles, { now = Math.floor(Date.now() / 1000), youngSec = 7 * 86400, busyFunders = new Set() } = {}) {
   const funders = new Map();
   for (const p of profiles) if (p.funder) funders.set(p.funder, [...(funders.get(p.funder) || []), p.wallet]);
-  const clusters = [...funders.entries()].filter(([, ws]) => ws.length >= 2).map(([funder, ws]) => ({ funder, wallets: ws }));
+  // A funder that sends a thousand transactions a day is an exchange or a service, not a puppet master.
+  const shared = [...funders.entries()].filter(([, ws]) => ws.length >= 2).map(([funder, ws]) => ({ funder, wallets: ws, busy: busyFunders.has(funder) }));
+  const clusters = shared.filter((c) => !c.busy);
+  const viaBusy = shared.filter((c) => c.busy);
   const inCluster = new Set(clusters.flatMap((c) => c.wallets));
   const out = profiles.map((p) => {
     const ageSec = !p.full && p.firstSeen ? now - p.firstSeen : null;
@@ -122,6 +125,8 @@ export function walletFlags(profiles, { now = Math.floor(Date.now() / 1000), you
     young: out.filter((p) => p.young).length,
     clusters,
     clusteredWallets: inCluster.size,
+    viaBusy,
+    viaBusyWallets: viaBusy.reduce((a, c) => a + c.wallets.length, 0),
   };
 }
 
@@ -138,6 +143,7 @@ export function story({ symbol, c, d, w }) {
     const bits = [];
     if (w.young) bits.push(`${w.young} of the top ${w.checked} wallets are less than a week old`);
     if (w.clusters.length) bits.push(`${w.clusteredWallets} were funded by the same ${w.clusters.length === 1 ? 'address' : `${w.clusters.length} addresses`}`);
+    else if (w.viaBusyWallets) bits.push(`${w.viaBusyWallets} got their first SOL from the same busy address (an exchange or a service, so not a red flag on its own)`);
     if (bits.length) s.push(`On Solana, ${bits.join(', and ')}.`);
   }
   if (d?.traders) s.push(`Over 24 hours CoinGecko counts ${f0(d.traders)} traders for ${usd(d.volumeUsd)} of volume: ${usd(d.usdPerTrader)} and ${d.tradesPerTrader.toFixed(1)} trades per trader.`);

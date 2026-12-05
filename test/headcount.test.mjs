@@ -68,3 +68,15 @@ test('story writes the key numbers', () => {
   assert.match(s, /1 of the top 1 wallets are less than a week old/);
   assert.match(s, /\$2\.0k and 10\.0 trades per trader/);
 });
+
+test('walletFlags: a busy shared funder is not a cluster', () => {
+  const now = 1_000_000;
+  const w = walletFlags([
+    { wallet: 'A', sigs: 10, full: false, firstSeen: now - 3600, funder: 'X' },
+    { wallet: 'B', sigs: 10, full: false, firstSeen: now - 3600, funder: 'X' },
+  ], { now, busyFunders: new Set(['X']) });
+  assert.equal(w.clusters.length, 0);
+  assert.equal(w.clusteredWallets, 0);
+  assert.equal(w.viaBusyWallets, 2);
+  assert.match(story({ symbol: 'Q', c: crowd([tr('A', 5, 'buy', 0), tr('B', 5, 'buy', 60)]), d: null, w }), /2 got their first SOL from the same busy address/);
+});

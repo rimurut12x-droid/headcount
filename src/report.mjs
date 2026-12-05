@@ -1,7 +1,7 @@
 // One token end to end: pick its deepest pool on CoinGecko, read the latest trades and the 24 h
 // counters, then look up the biggest traders' wallets on Solana.
 import { crowd, day, walletFlags, story } from './headcount.mjs';
-import { walletProfile } from './solana.mjs';
+import { walletProfile, isBusyFunder } from './solana.mjs';
 
 const SOL = 'So11111111111111111111111111111111111111112';
 const STABLES = new Set(['EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v', 'Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB']);
@@ -35,7 +35,11 @@ export async function analyzeToken({ mint, cg, wallets = 8, onProgress = () => {
         profiles.push({ wallet: t.wallet, error: err.message, sigs: null, full: false, firstSeen: null, funder: null });
       }
     }
-    w = walletFlags(profiles);
+    const counts = new Map();
+    for (const p of profiles) if (p.funder) counts.set(p.funder, (counts.get(p.funder) || 0) + 1);
+    const busyFunders = new Set();
+    for (const [f, n] of counts) if (n >= 2 && (await isBusyFunder(f).catch(() => false))) busyFunders.add(f);
+    w = walletFlags(profiles, { busyFunders });
   }
   // Light timeline for the chart: one point per trade.
   const series = trades.filter((x) => !x.anomalous && x.usd > 0).map((x) => [x.t, x.wallet, x.kind === 'sell' ? -x.usd : x.usd]);
