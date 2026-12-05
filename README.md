@@ -11,7 +11,7 @@ share of the volume, and turns that into one number: the **effective headcount**
 equally sized traders the volume is really worth. Then it looks up the biggest wallets on
 Solana: how old they are, and who sent them their first SOL.
 
-**Demo video:** <!-- VIDEO -->
+**Demo video:** https://youtu.be/jNk_nuoGYn4
 
 ![Headcount result](docs/screenshot-result.png)
 

@@ -7,7 +7,7 @@ Deadline: 2026-12-15 23:59:59 UTC. Winners announced 2026-12-22.
 https://github.com/rimurut12x-droid/headcount
 
 ## Demo video (up to 3 minutes)
-<YouTube link>
+https://youtu.be/jNk_nuoGYn4
 
 ## Project name and one-line pitch
 Headcount: trending counts trades, Headcount counts people. Paste a Solana token and get its effective headcount, how many equally sized traders its volume is really worth, plus a check of the biggest wallets on Solana, a paragraph you can paste and a live card you can embed.
