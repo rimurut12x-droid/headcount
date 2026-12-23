@@ -138,7 +138,7 @@ async function league() {
 $('#copy-story').addEventListener('click', () => navigator.clipboard?.writeText($('#story').textContent));
 $('#copy-embed').addEventListener('click', () => navigator.clipboard?.writeText($('#embed-md').textContent));
 
-league();
+void league();
 const q = new URLSearchParams(location.search);
 if (q.get('sample')) check('sample');
 else if (q.get('mint')) check(q.get('mint'));
